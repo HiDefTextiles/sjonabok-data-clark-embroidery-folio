@@ -1,9 +1,5 @@
 # Folio of embroidery designs
 
-Clark Art Institute Library folio catalogued circa 1800. The colour reader screened 70 PDF pages. Its provisional grids retain page-level provenance and use the accompanying ink palette.
+The original colour pass was withdrawn. Many leaves contain several mounted sheets with different grid orientations, scales and palettes. Future transcriptions need to isolate each chart before fitting its grid and sampling the paint.
 
-[Source record](https://archive.org/details/MAB.31962000791768Images_20130816)
-
-[First-pass inventory](books/first-pass.csv) · [Draft text grids](patterns/books/)
-
-Build the gallery with `python build_gallery.py OUTPUT` after initialising the Sjónabók submodule. The preview uses the shared HI palette plus the recorded colour for the sixth ink.
+[Source record](https://archive.org/details/MAB.31962000791768Images_20130816) · [Withdrawn first-pass audit](audit/rejected-first-pass/pages.csv)
