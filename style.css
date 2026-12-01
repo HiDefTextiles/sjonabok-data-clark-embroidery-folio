@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  --ink: #18162a;
+  --blue: #10099f;
+  --paper: #fff;
+  --panel: #f4f4fb;
+  --rule: #deddeb;
+  font: 100%/1.55 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+body { margin: 0; }
+.site-header, main { padding-inline: max(1rem, calc((100% - 72rem) / 2)); }
+.site-header { padding-block: .9rem; border-bottom: 1px solid var(--rule); }
+.site-header a { font-weight: 700; }
+main { padding-block: 2rem 4rem; }
+a { color: var(--blue); text-underline-offset: .18em; }
+a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+h1, h2 { line-height: 1.12; margin-block: 0 1rem; }
+h1 { font-size: clamp(2rem, 6vw, 4rem); max-width: 24ch; }
+h2 { font-size: 1.6rem; }
+h2 span { font-size: 1rem; font-weight: 500; }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem 1.5rem; }
+dt { font-weight: 650; }
+dd { margin: 0; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; }
+section + section { margin-top: 2.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.card { border: 1px solid var(--rule); min-width: 0; }
+.preview { display: grid; height: 9rem; padding: .75rem; background: var(--panel); }
+.preview img { width: 100%; height: 100%; min-height: 0; object-fit: contain; image-rendering: pixelated; }
+.caption { padding: .6rem .75rem; overflow-wrap: anywhere; }
+.caption p { font-size: .875rem; margin: .2rem 0 0; }
+.caption p:empty { display: none; }
+.comparison-card { grid-column: 1 / -1; }
+.comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.comparison figure { margin: 0; min-width: 0; border: 1px solid var(--rule); }
+.comparison figcaption { padding: .45rem .75rem; font-weight: 600; }
+.comparison .preview { height: 16rem; }
+
+input[name="chart-filter"] { position: absolute; opacity: 0; }
+input[name="chart-filter"] + label {
+  display: inline-block;
+  margin: 0 .35rem .85rem 0;
+  padding: .35rem .65rem;
+  border: 1px solid var(--rule);
+  cursor: pointer;
+}
+input[name="chart-filter"]:checked + label { color: var(--paper); background: var(--blue); }
+input[name="chart-filter"]:focus-visible + label { outline: 2px solid var(--blue); outline-offset: 2px; }
+#filter-pairs:checked ~ .grid > .card:not(.has-reference-grid),
+#filter-unpaired:checked ~ .grid > .has-reference-grid { display: none; }
+.card:target { outline: 2px solid var(--blue); scroll-margin-top: 1rem; }
+.comparison figcaption { overflow-wrap: anywhere; }
+@media (max-width: 36rem) {
+  .comparison .preview { height: 10rem; padding: .35rem; }
+  .comparison figcaption { padding: .35rem; font-size: .875rem; }
+}
+.difference-key { margin: .45rem .75rem; font-size: .8rem; }
+.difference-key span {
+  display: inline-block;
+  margin-right: .65rem;
+}
+.difference-key span::before {
+  display: inline-block;
+  content: "";
+  width: .7em;
+  height: .7em;
+  margin-right: .25em;
+  background: var(--cell);
+}
+.difference-key .extra { --cell: #d61f69; }
+.difference-key .missed { --cell: #2dd2c0; }
+.difference-key .outside { --cell: #fac55b; }
+
+nav + h2 { margin-top: 1.5rem; }
+.pattern-sources p { margin: .2rem 0 0; font-size: .9rem; }
+
+.plate-versions section {
+  margin-block: 1.5rem;
+}
+
+.plate-versions ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.plate-versions img {
+  display: block;
+  width: 100%;
+  height: 7rem;
+  object-fit: contain;
+  margin-bottom: .35rem;
+}
+
+.plate-versions img {
+  image-rendering: pixelated;
+}
+
+.plate-download {
+  display: block;
+  margin-top: .25rem;
+  font-size: .85rem;
+}
+
+.shape-score {
+  display: inline-block;
+  margin: .45rem .75rem;
+  padding: .2rem .55rem;
+  border-radius: .25rem;
+  font-weight: 600;
+}
+
+.shape-score.very-high { background: #2dd2c0; color: var(--ink); }
+.shape-score.likely { background: #fac55b; color: var(--ink); }
+.shape-score.fair { background: #d61f69; color: var(--paper); }
