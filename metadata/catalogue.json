@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-clark-embroidery-folio",
+  "source_url": "https://archive.org/details/MAB.31962000791768Images_20130816",
+  "object": {
+    "title": "Folio of embroidery designs"
+  },
+  "overview": {
+    "catalogue_note": "Clark Art Institute Library folio catalogued circa 1800. The colour reader screened 70 PDF pages. Its provisional grids retain page-level provenance and use the accompanying ink palette."
+  },
+  "references": [],
+  "dataset_catalogue": {
+    "code": "clark-embroidery-folio",
+    "title": "Folio of embroidery designs",
+    "author": "",
+    "place": "",
+    "year": "ca. 1800",
+    "holder": "Clark Art Institute Library",
+    "accession": "31962000791768",
+    "rights": "Historical chart drafts. Scan redistribution terms unspecified.",
+    "status": "First pass · 143 draft grids",
+    "record_url": "https://archive.org/details/MAB.31962000791768Images_20130816"
+  },
+  "gallery_source": {
+    "source_type": "Original manuscript scan",
+    "title": "Folio of embroidery designs",
+    "year": "ca. 1800",
+    "url": "https://archive.org/details/MAB.31962000791768Images_20130816"
+  }
+}
