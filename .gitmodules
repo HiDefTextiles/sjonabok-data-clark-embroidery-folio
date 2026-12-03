@@ -1,4 +1,4 @@
 [submodule "sjonabok"]
 	path = sjonabok
-	url = https://github.com/sjonabok/Sjonabok.git
+	url = https://github.com/sjonabok/digitiser.git
 	branch = main
